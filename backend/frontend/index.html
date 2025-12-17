@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Secure Finance Demo</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; max-width:720px; margin:24px auto; padding:12px; }
+    input, button { padding:8px; margin:6px 0; width:100%; box-sizing:border-box; }
+    .row { display:flex; gap:8px; }
+    .row > * { flex:1 }
+    pre { background:#f6f6f6; padding:12px; overflow:auto }
+  </style>
+</head>
+<body>
+  <h1>Secure Finance API — Minimal Demo</h1>
+
+  <section>
+    <h2>Register</h2>
+    <input id="reg_email" placeholder="email@example.com" />
+    <input id="reg_password" placeholder="password (min 12 for registration)" type="password" />
+    <button id="btn_register">Register</button>
+    <div id="reg_result"></div>
+  </section>
+
+  <section>
+    <h2>Login</h2>
+    <input id="login_email" placeholder="email@example.com" />
+    <input id="login_password" placeholder="password" type="password" />
+    <div class="row">
+      <button id="btn_login">Login</button>
+      <button id="btn_logout">Logout</button>
+    </div>
+    <div id="login_result"></div>
+  </section>
+
+  <section>
+    <h2>Transactions</h2>
+    <button id="btn_list">List my transactions</button>
+    <pre id="tx_out">(no data)</pre>
+  </section>
+
+  <script src="./app.js"></script>
+</body>
+</html>
